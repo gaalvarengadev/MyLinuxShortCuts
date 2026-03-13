@@ -1,0 +1,26 @@
+#from this point, there my stuff !
+
+ # this bind do F2 --> pwd and ls   
+ bind -x '"\eOQ":"pwd; ls"'
+ 
+ #bind clear F4
+ bind -x '"\eOS":"clear"'
+
+ #bind  Each time you click the key, it goes back one repository.
+ bind -x '"\C-b":"cd ..; pwd;"'
+
+ # bind for open the ~/.bashrc
+ bind -x '"\C-e":"nano ~/.bashrc"'
+
+
+
+
+
+
+
+
+
+
+
+
+
